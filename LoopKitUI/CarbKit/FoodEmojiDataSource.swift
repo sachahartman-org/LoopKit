@@ -15,8 +15,8 @@ final class FoodEmojiDataSource: EmojiDataSource {
         var fast = [
             "🍭", // lollipop
             "🧃", // juice box
-            "🥤", // cup with straw (soda)
-            "🍬", // candy
+            "🥤", // to-go cup
+            "🍬", // sweets
             "🍯", // honey pot
             "🍇", // grapes
             "🫐", // blueberries
@@ -32,18 +32,17 @@ final class FoodEmojiDataSource: EmojiDataSource {
             "🍑", // peach
             "🍒", // cherries
             "🍓", // strawberry
-            "🥝", // kiwi fruit
+            "🥝", // kiwi
             "🥭", // mango
-            "🌽", // ear of corn
             "🍿", // popcorn
             "🍘", // rice cracker
             "🍡", // dango
             "🍦", // soft ice cream
             "🍧", // shaved ice
             "🎂", // birthday cake
-            "🥠", // fortune cookie
-            "☕️", // coffee
-            "🫖" // tea
+            "☕️", // hot beverage
+            "🫖" // teapot
+            "🧋", // bubble tea
         ]
 
         return fast
@@ -52,22 +51,27 @@ final class FoodEmojiDataSource: EmojiDataSource {
     private static let medium: [String] = {
         var medium = [
             "🌮", // taco
+            "🌯", // burrito
             "🍟", // french fries
             "🍳", // cooking
+            "🥚", // egg
+            "🐟", // fish
             "🍲", // pot of food
             "🥘", // pan of food
+            "🍝", // spaghetti
             "🍱", // bento box
-            "🍛", // curry rice
-            "🍜", // steaming bowl (ramen / noodle soup)
+            "🍛", // curry and rice
+            "🍜", // steaming bowl
             "🍠", // roasted sweet potato
             "🍤", // fried shrimp
             "🦪", // oyster
-            "🍥", // fish cake with swirl
+            "🍥", // fish cake with swirl design
             "🥪", // sandwich
-            "🥙", // pita sandwich
+            "🥙", // pitta sandwich
             "🧆", // falafel
             "🫔", // tamale
-            "🥫", // canned food
+            "🥫", // tinned food
+            "🍵", // teacup without handle
             "🥟", // dumpling
             "🥡", // takeout box
             "🍢", // oden
@@ -75,23 +79,29 @@ final class FoodEmojiDataSource: EmojiDataSource {
             "🍅", // tomato
             "🥔", // potato
             "🥕", // carrot
-            "🌶", // hot pepper
-            "🫑", // bell pepper
+            "🌽", // ear of corn
+            "🌶", // chilli pepper
+            "🫑", // pepper
             "🧅", // onion
             "🧄", // garlic
             "🥒", // cucumber
             "🥗", // green salad
-            "🥬", // leafy green
-            "🍄", // mushroom
+            "🫒", // olive
+            "🥬", // leafy greens
+            "🥑", // avocado
+            "🍄‍🟫", // brown mushroom
             "🥦", // broccoli
-            "🍆", // eggplant
+            "🫛", // pea pod
+            "🍆", // aubergine
+            "🫜", // root vegetable
+            "🫚", // ginger root
             "🫘", // beans
             "🥥", // coconut
             "🍞", // bread
             "🥐", // croissant
-            "🥖", // baguette bread
+            "🥖", // baguette
             "🥯", // bagel
-            "🫓", // flat bread
+            "🫓", // flatbread
             "🥨", // pretzel
             "🥞", // pancakes
             "🧇", // waffle
@@ -99,6 +109,7 @@ final class FoodEmojiDataSource: EmojiDataSource {
             "🍚", // cooked rice
             "🍼", // baby bottle
             "🥛", // glass of milk
+            "🧀", // cheese wedge
             "🍮", // custard
             "🥧", // pie
             "🍨", // ice cream
@@ -108,7 +119,6 @@ final class FoodEmojiDataSource: EmojiDataSource {
             "🥮", // moon cake
             "🍰", // shortcake
             "🍫", // chocolate bar
-            "🧋", // bubble tea
        ]
 
         return medium
@@ -117,20 +127,16 @@ final class FoodEmojiDataSource: EmojiDataSource {
     private static let slow: [String] = {
         var slow = [
             "🍕", // pizza
-            "🥑", // avocado
-            "🥚", // egg
             "🥜", // peanuts
             "🌰", // chestnut
-            "🧀", // cheese wedge
+            "🥠", // fortune cookie
             "🫕", // fondue
             "🍖", // meat on bone
             "🍗", // poultry leg
             "🥓", // bacon
             "🍔", // hamburger
             "🌭", // hot dog
-            "🌯", // burrito
-            "🍝", // spaghetti
-            "🥩", // cut of meat
+            "🥩", // steak
             "🧈", // butter
             "🦴", // bone
         ]
@@ -140,7 +146,7 @@ final class FoodEmojiDataSource: EmojiDataSource {
 
     private static let other: [String] = {
         var other = [
-            "🍶", // sake
+            "🍶", // sake bottle and cup
             "🍾", // bottle with popping cork
             "🍷", // wine glass
             "🍸", // cocktail glass
@@ -149,17 +155,16 @@ final class FoodEmojiDataSource: EmojiDataSource {
             "🥂", // clinking glasses
             "🥃", // tumbler glass
             "🍹", // tropical drink
-            "🧉", // mate
+            "🧉", // maté
             "🫗", // pouring liquid
             "🥣", // bowl with spoon
             "🥤", // cup with straw
             "🥢", // chopsticks
-            "🍵", // teacup without handle
             "🍴", // fork and knife
             "🍽", // fork and knife with plate
             "🥄", // spoon
             "🫙", // jar
-            "🧊", // ice cube
+            "🧊", // ice
             "🧂", // salt
             "1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣",
             "6️⃣", "7️⃣", "8️⃣", "9️⃣", "🔟"
@@ -190,7 +195,7 @@ final class FoodEmojiDataSource: EmojiDataSource {
             EmojiSection(
                 title: LocalizedString("Other", comment: "Section title for no-carb food"),
                 items: type(of: self).other,
-                indexSymbol: "⋯ "
+                indexSymbol: "🍽️"
             )
         ]
     }
